@@ -26,22 +26,22 @@ src/
   Administrator.h — администратор
   classes.cpp     — реализация классов
   main.cpp        — меню и ввод данных
-build.bat         — сборка (Visual Studio)
+build.bat         — сборка и запуск в один клик (Visual Studio)
+.gitignore        — служебные файлы сборки не попадают в репозиторий
 ```
 
-## Сборка
+## Сборка и запуск
+
+Двойной клик по `build.bat`: скрипт сам находит Visual Studio, собирает
+`priemnaya.exe` и сразу запускает программу. Данные вводятся с клавиатуры
+в консоли.
+
+Собрать вручную (из Developer PowerShell):
 
 ```
 cl /std:c++17 /EHsc /utf-8 /O2 /MT /Fe:priemnaya.exe src\*.cpp
-```
-
-## Запуск
-
-```
 priemnaya.exe
 ```
-
-Данные вводятся с клавиатуры в консоли.
 
 ## Ветки
 
